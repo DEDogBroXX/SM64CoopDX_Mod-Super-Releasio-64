@@ -1,0 +1,3 @@
+-- name: Super Releasio 64
+-- description: Born from the deepest, darkest recesses of Kaze's soul, Super Releasio 64 has you play as Toad, in levels made of Toad, while listening to Toad. Many of Toad's moves will result in him gaining extreme speed near-instantly. A version with the number textures reverted back from Toad is also available, edited by Tomatobird8.\n\nAuthor: Kaze Emanuar.\n\nPorted by \\#0056bb\\\D\\#0056ff\\o\\#0080ff\\g\\#00aaff\\B\\#00d4ff\\r\\#00b7ff\\o\
+-- incompatible: romhack

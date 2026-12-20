@@ -1,0 +1,21 @@
+// castle_grounds_area_1
+const MacroObject castle_grounds_area_1_macro_objs[] = {
+    MACRO_OBJECT_WITH_BEH_PARAM(macro_wooden_signpost, 261, 5288, 722, -800, 0x32),
+    MACRO_OBJECT_WITH_BEH_PARAM(macro_wooden_signpost, 90, 1740, 35, 2500, 0x41),
+    MACRO_OBJECT_WITH_BEH_PARAM(macro_wooden_signpost, 0, -1566, 260, 3503, 0xa7),
+    MACRO_OBJECT_WITH_BEH_PARAM(macro_wooden_signpost, 81, -4666, 260, 922, 0x33),
+    MACRO_OBJECT(macro_hidden_1up_in_pole, 0, -6270, 975, -2145),
+    MACRO_OBJECT(macro_1up, 0, -440, 3180, -5000),
+    MACRO_OBJECT(macro_1up, 0, 0, 3180, -5200),
+    MACRO_OBJECT(macro_1up, 0, 440, 3180, -5000),
+    MACRO_OBJECT(macro_box_wing_cap, 0, 13, 3476, -5646),
+    MACRO_OBJECT(macro_hidden_1up_trigger, 0, 0, 535, -500),
+    MACRO_OBJECT(macro_hidden_1up_trigger, 0, 0, 535, -1774),
+    MACRO_OBJECT_WITH_BEH_PARAM(macro_hidden_1up, 0, 0, 510, -1170, 0x2),
+    MACRO_OBJECT(macro_yellow_coin, 0, 0, 540, -1774),
+    MACRO_OBJECT(macro_yellow_coin, 0, 0, 540, -500),
+    MACRO_OBJECT_WITH_BEH_PARAM(macro_cannon_open, 0, 2384, 70, 1961, 0x40),
+    MACRO_OBJECT(macro_butterfly_triplet_2, 0, -6240, 295, 320),
+    MACRO_OBJECT(macro_butterfly_triplet_2, 0, 6330, 710, -3760),
+    MACRO_OBJECT_END(),
+};
